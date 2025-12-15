@@ -1,0 +1,5 @@
+f:\MyProjects\WindowLayoutManager\WindowLayoutManager\WindowLayoutManager\obj\Debug\net10.0-windows\WindowLayoutManager.csproj.AssemblyReference.cache
+f:\MyProjects\WindowLayoutManager\WindowLayoutManager\WindowLayoutManager\obj\Debug\net10.0-windows\MainWindow.g.cs
+f:\MyProjects\WindowLayoutManager\WindowLayoutManager\WindowLayoutManager\obj\Debug\net10.0-windows\App.g.cs
+f:\MyProjects\WindowLayoutManager\WindowLayoutManager\WindowLayoutManager\obj\Debug\net10.0-windows\WindowLayoutManager_MarkupCompile.cache
+f:\MyProjects\WindowLayoutManager\WindowLayoutManager\WindowLayoutManager\obj\Debug\net10.0-windows\WindowLayoutManager_MarkupCompile.lref
